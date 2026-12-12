@@ -18,6 +18,10 @@
 <body>
     <p class="header"><a class="small_text">(unofficial)</a> Vesper Client version archive <a class="small_text">by JJ_boi</a></p>
 
+    <!-- config folder path -->
+    <p>Config folder: <a class="config_path" title="Click to copy">if you see this, please enabled javascript in your browser.</a> (click to copy)</p>
+    <br>
+
     <!-- injector download -->
     <!-- released on 12/10/2026 -->
     <p>Vesper Injector v2.0.0 | <a href="./injector/VesperInjector-2.0.0.zip" class="link">Download</a></p>
@@ -82,5 +86,15 @@
     <br>
 
 </body>
+
+<script>
+    // w coding fr
+    configPath = "%appdata%\\Vesper Client\\configs"
+    document.querySelector(".config_path").textContent = configPath;
+    document.querySelector(".config_path").onclick = () => {
+        navigator.clipboard.writeText(configPath);
+        alert("Copied: " + configPath);
+    };
+</script>
 
 </html>

@@ -18,9 +18,15 @@ p.header {
 }
 
 a.link { /* links */
-    color: #00FFFF
+    color: #00FFFF;
 }
 
 a.small_text {
     font-size: small;
+}
+
+a.config_path {
+    color: #00FFFF;
+    cursor: pointer;
+    
 }
